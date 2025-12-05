@@ -1,0 +1,12 @@
+{
+  "pages": {
+    "/_app": []
+  },
+  "devFiles": [],
+  "polyfillFiles": [],
+  "lowPriorityFiles": [
+    "static/FbBDTOosEMaICRNSN3sHO/_ssgManifest.js",
+    "static/FbBDTOosEMaICRNSN3sHO/_buildManifest.js"
+  ],
+  "rootMainFiles": []
+}

@@ -1,0 +1,3 @@
+{
+  "/(dashboard)/quizzes/add/page": "app/(dashboard)/quizzes/add/page.js"
+}

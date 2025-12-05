@@ -1,0 +1,12 @@
+var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/app/_not-found/page.js")
+R.c("server/chunks/ssr/4ac0b_next_dist_a50ae10c._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__574d41f8._.js")
+R.c("server/chunks/ssr/4ac0b_next_dist_4795721f._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__7f148858._.js")
+R.c("server/chunks/ssr/4ac0b_7281532d._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__973cbffd._.js")
+R.c("server/chunks/ssr/4ac0b_next_dist_client_components_7cd06592._.js")
+R.c("server/chunks/ssr/4ac0b_next_dist_client_components_builtin_forbidden_12d3a9c2.js")
+R.c("server/chunks/ssr/OneDrive_Desktop_p-2__next-internal_server_app__not-found_page_actions_7f22d071.js")
+R.m("[project]/OneDrive/Desktop/p-2/node_modules/next/dist/esm/build/templates/app-page.js?page=/_not-found/page { MODULE_0 => \"[project]/OneDrive/Desktop/p-2/src/app/layout.tsx [app-rsc] (ecmascript, Next.js Server Component)\", MODULE_1 => \"[project]/OneDrive/Desktop/p-2/node_modules/next/dist/client/components/builtin/not-found.js [app-rsc] (ecmascript, Next.js Server Component)\", MODULE_2 => \"[project]/OneDrive/Desktop/p-2/node_modules/next/dist/client/components/builtin/forbidden.js [app-rsc] (ecmascript, Next.js Server Component)\", MODULE_3 => \"[project]/OneDrive/Desktop/p-2/node_modules/next/dist/client/components/builtin/unauthorized.js [app-rsc] (ecmascript, Next.js Server Component)\", MODULE_4 => \"[project]/OneDrive/Desktop/p-2/node_modules/next/dist/client/components/builtin/not-found.js [app-rsc] (ecmascript, Next.js Server Component)\" } [app-rsc] (ecmascript)")
+module.exports=R.m("[project]/OneDrive/Desktop/p-2/node_modules/next/dist/esm/build/templates/app-page.js?page=/_not-found/page { MODULE_0 => \"[project]/OneDrive/Desktop/p-2/src/app/layout.tsx [app-rsc] (ecmascript, Next.js Server Component)\", MODULE_1 => \"[project]/OneDrive/Desktop/p-2/node_modules/next/dist/client/components/builtin/not-found.js [app-rsc] (ecmascript, Next.js Server Component)\", MODULE_2 => \"[project]/OneDrive/Desktop/p-2/node_modules/next/dist/client/components/builtin/forbidden.js [app-rsc] (ecmascript, Next.js Server Component)\", MODULE_3 => \"[project]/OneDrive/Desktop/p-2/node_modules/next/dist/client/components/builtin/unauthorized.js [app-rsc] (ecmascript, Next.js Server Component)\", MODULE_4 => \"[project]/OneDrive/Desktop/p-2/node_modules/next/dist/client/components/builtin/not-found.js [app-rsc] (ecmascript, Next.js Server Component)\" } [app-rsc] (ecmascript)").exports

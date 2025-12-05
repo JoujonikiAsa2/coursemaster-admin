@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(dashboard)/layout,_N_T_/(dashboard)/quizzes/layout,_N_T_/(dashboard)/quizzes/add/layout,_N_T_/(dashboard)/quizzes/add/page,_N_T_/quizzes/add"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/!KGRhc2hib2FyZCk/quizzes/add/__PAGE__",
+    "/!KGRhc2hib2FyZCk/quizzes/add",
+    "/!KGRhc2hib2FyZCk/quizzes",
+    "/!KGRhc2hib2FyZCk",
+    "/_index",
+    "/_head"
+  ]
+}

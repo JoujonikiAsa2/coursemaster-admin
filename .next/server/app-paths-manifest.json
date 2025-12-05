@@ -1,0 +1,17 @@
+{
+  "/(dashboard)/assignments/[id]/submissions/page": "app/(dashboard)/assignments/[id]/submissions/page.js",
+  "/(dashboard)/assignments/add/page": "app/(dashboard)/assignments/add/page.js",
+  "/(dashboard)/assignments/page": "app/(dashboard)/assignments/page.js",
+  "/(dashboard)/courses/[id]/page": "app/(dashboard)/courses/[id]/page.js",
+  "/(dashboard)/courses/add/page": "app/(dashboard)/courses/add/page.js",
+  "/(dashboard)/courses/page": "app/(dashboard)/courses/page.js",
+  "/(dashboard)/enrollments/page": "app/(dashboard)/enrollments/page.js",
+  "/(dashboard)/page": "app/(dashboard)/page.js",
+  "/(dashboard)/payments/page": "app/(dashboard)/payments/page.js",
+  "/(dashboard)/quizzes/add/page": "app/(dashboard)/quizzes/add/page.js",
+  "/(dashboard)/quizzes/page": "app/(dashboard)/quizzes/page.js",
+  "/(dashboard)/users/page": "app/(dashboard)/users/page.js",
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/login/page": "app/login/page.js"
+}

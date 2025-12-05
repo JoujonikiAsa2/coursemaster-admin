@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(dashboard)/layout,_N_T_/(dashboard)/assignments/layout,_N_T_/(dashboard)/assignments/add/layout,_N_T_/(dashboard)/assignments/add/page,_N_T_/assignments/add"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/!KGRhc2hib2FyZCk/assignments/add/__PAGE__",
+    "/!KGRhc2hib2FyZCk/assignments/add",
+    "/!KGRhc2hib2FyZCk/assignments",
+    "/!KGRhc2hib2FyZCk",
+    "/_index",
+    "/_head"
+  ]
+}

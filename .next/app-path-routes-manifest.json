@@ -1,0 +1,17 @@
+{
+  "/(dashboard)/assignments/[id]/submissions/page": "/assignments/[id]/submissions",
+  "/(dashboard)/assignments/add/page": "/assignments/add",
+  "/(dashboard)/assignments/page": "/assignments",
+  "/(dashboard)/courses/[id]/page": "/courses/[id]",
+  "/(dashboard)/courses/add/page": "/courses/add",
+  "/(dashboard)/courses/page": "/courses",
+  "/(dashboard)/enrollments/page": "/enrollments",
+  "/(dashboard)/page": "/",
+  "/(dashboard)/payments/page": "/payments",
+  "/(dashboard)/quizzes/add/page": "/quizzes/add",
+  "/(dashboard)/quizzes/page": "/quizzes",
+  "/(dashboard)/users/page": "/users",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/login/page": "/login"
+}
